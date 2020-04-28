@@ -4,7 +4,7 @@
 
 [Colors](https://github.com/codewithkyle/brixi/wiki/Colors)
 
-Margins
+[Margins](https://github.com/codewithkyle/brixi/wiki/Margins)
 
 Paddings
 
