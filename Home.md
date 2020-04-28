@@ -10,7 +10,7 @@
 
 [Borders](https://github.com/codewithkyle/brixi/wiki/Borders)
 
-Shadows
+[Shadows](https://github.com/codewithkyle/brixi/wiki/Shadows)
 
 Containers
 
