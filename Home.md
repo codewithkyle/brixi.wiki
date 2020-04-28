@@ -16,5 +16,3 @@ Containers
 
 [Grid](https://github.com/codewithkyle/brixi/wiki/Grid)
 
-Easing
-
