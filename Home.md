@@ -1,8 +1,8 @@
 ## Navigation
 
-[Fonts](/Fonts)
+[Fonts](https://github.com/codewithkyle/brixi/wiki/Fonts)
 
-Colors
+[Colors](https://github.com/codewithkyle/brixi/wiki/Colors)
 
 Margins
 
