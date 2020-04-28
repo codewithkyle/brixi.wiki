@@ -8,7 +8,7 @@
 
 [Paddings](https://github.com/codewithkyle/brixi/wiki/Padding)
 
-Borders
+[Borders](https://github.com/codewithkyle/brixi/wiki/Borders)
 
 Shadows
 
