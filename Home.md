@@ -12,9 +12,9 @@
 
 Containers
 
-Flexbox
+[Flexbox](https://github.com/codewithkyle/brixi/wiki/Flexbox)
 
-Grid
+[Grid](https://github.com/codewithkyle/brixi/wiki/Grid)
 
 Easing
 
