@@ -1,6 +1,6 @@
 ## Navigation
 
-Fonts
+[Fonts](/Fonts)
 
 Colors
 
