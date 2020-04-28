@@ -6,7 +6,7 @@
 
 [Margins](https://github.com/codewithkyle/brixi/wiki/Margins)
 
-Paddings
+[Paddings](https://github.com/codewithkyle/brixi/wiki/Padding)
 
 Borders
 
