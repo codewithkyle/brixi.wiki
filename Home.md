@@ -1,4 +1,4 @@
-Welcome to the Brixi wiki!
+## Navigation
 
 Fonts
 
