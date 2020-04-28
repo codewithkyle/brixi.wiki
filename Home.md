@@ -17,3 +17,5 @@
 [Grid](https://github.com/codewithkyle/brixi/wiki/Grid)
 
 [Text](https://github.com/codewithkyle/brixi/wiki/Text)
+
+[Line Height](https://github.com/codewithkyle/brixi/wiki/Line-Height)
