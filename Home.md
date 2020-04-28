@@ -21,3 +21,5 @@
 [Line Height](https://github.com/codewithkyle/brixi/wiki/Line-Height)
 
 [Cursor](https://github.com/codewithkyle/brixi/wiki/Cursor)
+
+[Scrolling](https://github.com/codewithkyle/brixi/wiki/Scroll)
