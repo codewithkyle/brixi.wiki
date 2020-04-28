@@ -1,3 +1,5 @@
+[Variables](https://github.com/codewithkyle/brixi/wiki/CSS-Variables)
+
 [Fonts](https://github.com/codewithkyle/brixi/wiki/Fonts)
 
 [Colors](https://github.com/codewithkyle/brixi/wiki/Colors)
