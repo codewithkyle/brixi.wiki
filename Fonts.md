@@ -54,4 +54,4 @@ xl: 1.5
 
 **CSS:** `color`
 
-**Defaults:** see Colors
+**Defaults:** see [Colors](https://github.com/codewithkyle/brixi/wiki/Colors)
