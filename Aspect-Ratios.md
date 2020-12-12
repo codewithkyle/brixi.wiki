@@ -7,7 +7,7 @@
 aspectRatios: ["16:9", "4:3", "1:1"]
 ```
 
-**Examples:**
+**Output:**
 ```css
 .ar-16\:9::before{
 	content:"" !important;
