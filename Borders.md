@@ -9,8 +9,8 @@
 widths: [0, 1, 2]
 ```
 
-**Examples:**
-```
+**Output:**
+```css
 .border-2{
     border-width: 2px;
 }
@@ -30,8 +30,8 @@ widths: [0, 1, 2]
 styles: ["solid", "dashed", "dotted"]
 ```
 
-**Examples:**
-```
+**Output:**
+```css
 .border-dashed{
     border-style: dashed;
 }
@@ -51,8 +51,8 @@ styles: ["solid", "dashed", "dotted"]
 radius: [0.125, 0.25, 0.5]
 ```
 
-**Example:**
-```
+**Output:**
+```css
 .radius-0.25{
     border-radius: 0.25rem;
 }
