@@ -85,8 +85,8 @@ hd: 1920
 4k: 3840
 ```
 
-**Examples:**
-```
+**Output:**
+```css
 .w-tablet{
     width: 768px;
 }
@@ -106,8 +106,8 @@ hd: 1920
 columns: [2, 3, 4]
 ```
 
-**Example:**
-```
+**Output:**
+```css
 .w-1/2{
     width: 50%;
 }
