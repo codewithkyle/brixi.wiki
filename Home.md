@@ -1,6 +1,6 @@
 # Brixi
 
-A highly configurable utility first CSS framework built on CSS variables.
+A lightweight highly configurable utility first CSS framework.
 
 ## Configuration
 
