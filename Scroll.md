@@ -52,3 +52,16 @@
     scroll-snap-align: end;
 }
 ```
+
+## Overscroll
+```css
+.overscroll-auto{
+    overscroll-behavior: auto;   
+}
+.overscroll-contain{
+    overscroll-behavior: contain;
+}
+.overscroll-none{
+    overscroll-behavior: none;
+}
+```
